@@ -1,0 +1,5 @@
+interface:
+  display_name: "opus-loop-herdr"
+  short_description: "Review changes in a loop with Claude Opus"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "herdr-core"
+  short_description: "Coordinate agents and terminals with herdr-core"
+policy:
+  allow_implicit_invocation: true
