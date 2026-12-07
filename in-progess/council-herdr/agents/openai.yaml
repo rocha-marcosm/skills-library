@@ -1,0 +1,5 @@
+interface:
+  display_name: "council-herdr"
+  short_description: "Review work with three delegates"
+policy:
+  allow_implicit_invocation: false
