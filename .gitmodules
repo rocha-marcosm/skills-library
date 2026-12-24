@@ -21,3 +21,9 @@
 [submodule "sources/grafana"]
 	path = sources/grafana
 	url = https://github.com/grafana/skills.git
+[submodule "sources/cloudflare-security"]
+	path = sources/cloudflare-security
+	url = https://github.com/cloudflare/security-audit-skill
+[submodule "sources/tstack"]
+	path = sources/tstack
+	url = https://github.com/t3dotgg/tstack
